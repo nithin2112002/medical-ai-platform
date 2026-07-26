@@ -1,0 +1,41 @@
+medical-ai-platform/                          ← root folder after unzip
+│
+├── src/                                       ← ALL SOURCE CODE IS HERE
+│   ├── config.py                              paths, class names, constants
+│   │
+│   ├── model/                                 deep learning + explainability
+│   │   ├── cnn_model.py                       ResNet18-based classifier
+│   │   ├── train.py                           training script
+│   │   ├── gradcam.py                         Grad-CAM implementation
+│   │   └── predict.py                         inference + Grad-CAM pipeline
+│   │
+│   ├── llm/
+│   │   └── report_generator.py                Claude-based report drafting
+│   │
+│   ├── api/                                    REST API + database
+│   │   ├── main.py                             FastAPI app / routes
+│   │   ├── database.py                         SQLAlchemy engine/session
+│   │   ├── models_db.py                        ORM models
+│   │   └── schemas.py                          Pydantic request/response models
+│   │
+│   └── utils/
+│       └── synthetic_data.py                  synthetic dataset generator
+│
+├── frontend/
+│   └── streamlit_app.py                        web UI source code
+│
+├── tests/
+│   └── test_api.py                             test suite source code
+│
+├── reports/
+│   └── generate_pdf_report.py                  script that generates the PDF report
+│
+├── saved_models/
+│   └── disease_classifier.pt                   trained model weights (not source, but the artifact)
+│
+├── data/sample_dataset/                        synthetic training images
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+├── README.md
+└── LICENSE
